@@ -1,0 +1,16 @@
+{
+  "name": "productivities-packages",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Monorepo for @productivities/* shared packages — document-sources, document-extractor.",
+  "workspaces": [
+    "document-sources",
+    "document-extractor"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.6"
+  }
+}

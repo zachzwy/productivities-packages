@@ -1,0 +1,54 @@
+{
+  "name": "@productivities/document-extractor",
+  "version": "0.1.0",
+  "description": "Universal URL → text extractor. Routes via @productivities/document-sources and parses PDF, DOCX, EPUB, Markdown, LaTeX, reStructuredText, Jupyter, Google Docs, and plain text. Browser/service-worker friendly — no Node-only dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./test-fixtures/zip": "./test/fixtures/zip.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "url",
+    "extract",
+    "text",
+    "pdf",
+    "docx",
+    "epub",
+    "readability",
+    "arxiv",
+    "google-docs",
+    "markdown",
+    "service-worker",
+    "browser"
+  ],
+  "author": "Wenyu Zhang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zachzwy/productivities-packages.git",
+    "directory": "document-extractor"
+  },
+  "homepage": "https://github.com/zachzwy/productivities-packages/tree/main/document-extractor#readme",
+  "bugs": {
+    "url": "https://github.com/zachzwy/productivities-packages/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@productivities/document-sources": "^0.1.0",
+    "pdfjs-dist": "^5.6.205"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.6"
+  }
+}
